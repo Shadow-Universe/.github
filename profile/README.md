@@ -2,7 +2,7 @@
 
 Official GitHub organization for Shadow Universe L.L.C.
 
-- **Web:** [shadowuniverse.xyz](https://shadowuniverse.xyz)
+- **Web:** [shadowuniverse.xyz](https://www.shadowuniverse.xyz)
 - **Contact:** `support@shadowuniverse.xyz`
 
 ---
